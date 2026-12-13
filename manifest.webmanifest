@@ -1,0 +1,10 @@
+{
+ "id":"./","name":"СКТО Play","short_name":"СКТО Play","lang":"ru",
+ "description":"Техника конькобежного спорта в 3D, правила и три мини-игры.",
+ "start_url":"./","scope":"./","display":"standalone","background_color":"#0b0c10","theme_color":"#0b0c10",
+ "icons":[
+ {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+ {"src":"icon-512.png","sizes":"512x512","type":"image/png"},
+ {"src":"maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+ ]
+}
